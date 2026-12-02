@@ -1,0 +1,25 @@
+{
+  "name": "Research candidate: Timoshenko with a distributed damped oscillator",
+  "parameters": {
+    "a": {"positive": true},
+    "g": {"positive": true},
+    "omega": {"positive": true},
+    "d": {"positive": true}
+  },
+  "A": [
+    [0, -1, 0, 0, 0, 0],
+    [-1, 0, 0, 0, 0, 0],
+    [0, 0, 0, "-a", 0, 0],
+    [0, 0, "-a", 0, 0, 0],
+    [0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0]
+  ],
+  "B": [
+    [0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0],
+    [-1, 0, 0, 0, "g", 0],
+    [0, 0, 0, "-g", "d", "omega"],
+    [0, 0, 0, 0, "-omega", 0]
+  ]
+}

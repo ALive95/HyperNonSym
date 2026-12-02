@@ -69,3 +69,7 @@ coverage.xml
 
 # Cython debug symbols
 cython_debug/
+
+# Generated derivations and paper-reading intermediates
+output/
+tmp/

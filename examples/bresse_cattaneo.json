@@ -1,0 +1,32 @@
+{
+  "name": "Bresse-Cattaneo (2.2), coordinates (v,u,z,y,phi,eta,theta,sqrt(tau_q)*q)",
+  "parameters": {
+    "a": {"positive": true},
+    "ell": {"positive": true},
+    "k0": {"positive": true},
+    "m": {"positive": true},
+    "tau_q": {"positive": true},
+    "beta": {"positive": true},
+    "gamma": {"positive": true}
+  },
+  "A": [
+    [0, -1, 0, 0, 0, 0, 0, 0],
+    [-1, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, "-a", 0, 0, 0, 0],
+    [0, 0, "-a", 0, 0, 0, "m", 0],
+    [0, 0, 0, 0, 0, "-k0", 0, 0],
+    [0, 0, 0, 0, "-k0", 0, 0, 0],
+    [0, 0, 0, "m", 0, 0, 0, "1/sqrt(tau_q)"],
+    [0, 0, 0, 0, 0, 0, "1/sqrt(tau_q)", 0]
+  ],
+  "B": [
+    [0, 0, 0, 1, 0, "ell", 0, 0],
+    [0, 0, 0, 0, "-ell*k0", 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0],
+    [-1, 0, 0, 0, 0, 0, 0, 0],
+    [0, "ell*k0", 0, 0, 0, 0, 0, 0],
+    ["-ell", 0, 0, 0, 0, "gamma", 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, "beta/tau_q"]
+  ]
+}
